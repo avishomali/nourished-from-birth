@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Warm-Spiced Beef & Bean Chili — Nourished From Birth</title>
-  <meta name="description" content="A hearty, slow-simmered beef chili made with soaked beans, tomato sauce, and warm spices like turmeric, cinnamon, coriander, and cardamom. Easy to adapt for babies, toddlers, and the whole family." />
+  <title>Warm-Spiced Beef & Bean Chili | Nourished From Birth</title>
+  <meta name="description" content="A hearty beef chili with kidney and pinto beans, tomato sauce, and warm spices like cinnamon, coriander, turmeric, and cardamom. Cook the beans in an Instant Pot or on the stovetop, or use canned beans. Easy to adapt for babies and toddlers." />
   <link rel="stylesheet" href="../../css/style.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥣</text></svg>" />
   <style>
@@ -55,7 +55,15 @@
     .nourish-icon { font-size: 1.8rem; margin-bottom: 0.5rem; display: block; }
     .nourish-title { font-family: 'Jost', sans-serif; font-size: 0.95rem; font-weight: 500; color: var(--dark-brown); margin-bottom: 0.3rem; }
     .nourish-desc { font-size: 0.88rem; color: var(--text-light); line-height: 1.5; }
+    .sub-title { font-family: 'Playfair Display', Georgia, serif; font-size: 1.2rem; color: var(--dark-brown); margin: 0 0 0.6rem; }
+    .option-label { font-family: 'Jost', sans-serif; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--terracotta); margin: 1.5rem 0 0.8rem; display: block; }
+    .step-intro { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1rem; }
+    .storage-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 3rem; }
+    .storage-grid .storage-item { margin-bottom: 0; }
+    .age-table ul { margin: 0.4rem 0 0 1.2rem; padding: 0; }
+    .age-table li { margin-bottom: 0.3rem; }
     @media (max-width: 900px) {
+      .storage-grid { grid-template-columns: 1fr; }
       .recipe-hero-split { grid-template-columns: 1fr; }
       .recipe-hero-image { height: 320px; }
       .recipe-hero-info { padding: 2rem 1.5rem; }
@@ -73,7 +81,7 @@
   sender('c55b498fbe1031')
   </script>
   <meta property="og:title" content="Warm-Spiced Beef & Bean Chili" />
-  <meta property="og:description" content="A hearty, slow-simmered beef chili with soaked beans and warm spices, easy to adapt for babies, toddlers, and the whole family." />
+  <meta property="og:description" content="A hearty beef chili with kidney and pinto beans, tomato sauce, and warm spices like cinnamon, coriander, turmeric, and cardamom. Cook the beans in an Instant Pot or on the stovetop, or use canned beans. Easy to adapt for babies and toddlers." />
   <meta property="og:image" content="https://nourishedfrombirth.com/images/beef-bean-chili.webp" />
   <meta property="og:url" content="https://nourishedfrombirth.com/pages/recipes/beef-bean-chili" />
   <meta property="og:type" content="article" />
@@ -100,32 +108,36 @@
       <span class="label">Slow-Cooked Family Meals</span>
       <span class="age-badge">✓ 9 Months+</span>
       <h1>Warm-Spiced Beef & Bean Chili</h1>
-      <p style="font-size: 1rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">A hearty beef chili made with soaked beans, tomato sauce, and warm spices like turmeric, coriander, cardamom, cinnamon, paprika, and fennel.</p>
+      <p style="font-size: 1rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 0.8rem;">A hearty, comforting chili made with ground beef, kidney and pinto beans, tomato sauce, and a blend of warm spices. Cinnamon, coriander, turmeric, cardamom, and fennel give this chili a rich, distinctive flavor.</p>
+      <p style="font-size: 1rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">Prepare the beans in an Instant Pot or on the stovetop, or use canned beans for a convenient alternative.</p>
       <div class="recipe-meta-strip">
-        <div class="recipe-meta-item"><span class="meta-label">Method</span><span class="meta-value">Long simmer</span></div>
-        <div class="recipe-meta-item"><span class="meta-label">Time</span><span class="meta-value">3 to 4 hours</span></div>
+        <div class="recipe-meta-item"><span class="meta-label">Prep</span><span class="meta-value">15 min</span></div>
+        <div class="recipe-meta-item"><span class="meta-label">Cook</span><span class="meta-value">45 to 90 min</span></div>
+        <div class="recipe-meta-item"><span class="meta-label">Serves</span><span class="meta-value">About 6</span></div>
         <div class="recipe-meta-item"><span class="meta-label">Plus</span><span class="meta-value">Overnight soak</span></div>
         <div class="recipe-meta-item"><span class="meta-label">Age</span><span class="meta-value">9 months+</span></div>
       </div>
+      <p style="font-size: 0.85rem; color: var(--text-light); font-style: italic; margin-bottom: 1.2rem;">Cooking time excludes bean preparation. Overnight soaking is needed if using dried beans.</p>
       <div class="hero-ingredients">
         <h2>Ingredients</h2>
         <ul class="ingredients-list">
           <li>1 lb ground beef</li>
-          <li>1 medium onion, chopped</li>
-          <li>1 cup dried beans, preferably a mix of pinto and Great Northern beans, soaked overnight</li>
-          <li>2 cans tomato sauce, 8 oz each</li>
-          <li>1 cup filtered water</li>
-          <li>2 bay leaves</li>
-          <li>1 tsp turmeric, divided</li>
+          <li>¾ cup dried kidney beans</li>
+          <li>¾ cup dried pinto beans</li>
+          <li>1 large onion, finely chopped</li>
+          <li>2 cans (8 oz each) tomato sauce</li>
+          <li>½ cup filtered water, plus more as needed</li>
+          <li>1 to 2 tbsp butter, ghee, or preferred cooking fat</li>
+          <li>1 tsp ground turmeric, divided</li>
           <li>1 tsp ground cinnamon</li>
-          <li>½ tsp ground coriander</li>
-          <li>½ tsp paprika</li>
+          <li>1 tsp ground coriander</li>
+          <li>1 tsp paprika</li>
           <li>⅛ tsp ground cardamom</li>
           <li>¼ tsp fennel seeds, lightly crushed</li>
-          <li>⅛ tsp cayenne, optional</li>
-          <li>½ tsp black pepper</li>
-          <li>¾ to 1 tsp salt, or to taste</li>
-          <li>Butter, ghee, or another cooking fat, for browning</li>
+          <li>½ tsp ground black pepper</li>
+          <li>⅛ tsp cayenne pepper (optional)</li>
+          <li>2 bay leaves</li>
+          <li>Salt to taste</li>
         </ul>
       </div>
     </div>
@@ -134,93 +146,72 @@
   <div class="recipe-main">
 
     <h2 class="section-title">Instructions</h2>
+
+    <h3 class="sub-title">1. Prepare the beans</h3>
+    <p class="step-intro">Choose whichever method works best for your family.</p>
+
+    <span class="option-label">Option A: Instant Pot</span>
     <ol class="steps-list">
-      <li class="step-item">
-        <span class="step-number">1</span>
-        <span class="step-text">Cover the dried pinto and Great Northern beans generously with filtered water and soak overnight (<a href="../learn/soaking-legumes.html" style="color: var(--burgundy);">why we soak legumes</a>). The next day, drain and rinse well.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">2</span>
-        <span class="step-text">Heat a heavy-bottomed pot over medium heat and add a little butter, ghee, or cooking fat.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">3</span>
-        <span class="step-text">Add the onion and cook until soft and translucent.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">4</span>
-        <span class="step-text">Add ½ teaspoon of the turmeric to the onion and stir for about 30 seconds.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">5</span>
-        <span class="step-text">Increase the heat to medium-high and add the ground beef.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">6</span>
-        <span class="step-text">Brown the beef well, breaking it apart as it cooks. Try not to stir constantly. We want the beef to actually brown rather than steam in its own juices.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">7</span>
-        <span class="step-text">Once the beef is browned, add the remaining ½ teaspoon turmeric, cinnamon, coriander, paprika, cardamom, fennel seeds, cayenne if using, black pepper, and salt. Stir for about 30 seconds.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">8</span>
-        <span class="step-text">Add the soaked and drained beans, tomato sauce, filtered water, and bay leaves.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">9</span>
-        <span class="step-text">Stir well and bring to a gentle boil.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">10</span>
-        <span class="step-text">Reduce the heat to low, cover, and simmer gently for 3 to 4 hours, stirring occasionally.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">11</span>
-        <span class="step-text">Check the chili from time to time. If it becomes too thick before the beans are tender, add a little more hot filtered water.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">12</span>
-        <span class="step-text">Once the beans are fully tender and the chili has thickened, remove the bay leaves.</span>
-      </li>
-      <li class="step-item">
-        <span class="step-number">13</span>
-        <span class="step-text">Taste and adjust the salt or spices if needed.</span>
-      </li>
+      <li class="step-item"><span class="step-number">1</span><span class="step-text">Soak the dried beans overnight in plenty of filtered water (<a href="../learn/soaking-legumes.html" style="color: var(--burgundy);">why we soak legumes</a>).</span></li>
+      <li class="step-item"><span class="step-number">2</span><span class="step-text">Drain and rinse the beans.</span></li>
+      <li class="step-item"><span class="step-number">3</span><span class="step-text">Transfer them to the Instant Pot with 5 cups of fresh water.</span></li>
+      <li class="step-item"><span class="step-number">4</span><span class="step-text">Using the Sauté function, bring to a rolling boil and boil uncovered for 30 minutes.</span></li>
+      <li class="step-item"><span class="step-number">5</span><span class="step-text">If the beans are still firm, pressure-cook on High for 5 minutes, followed by a natural pressure release. Follow your appliance's instructions for cooking beans, including the half-full capacity limit.</span></li>
+      <li class="step-item"><span class="step-number">6</span><span class="step-text">Once completely tender, drain and set aside.</span></li>
     </ol>
 
-    <h2 class="section-title">Bean Notes</h2>
+    <span class="option-label">Option B: Stovetop</span>
+    <ol class="steps-list">
+      <li class="step-item"><span class="step-number">1</span><span class="step-text">Soak the dried beans overnight in filtered water.</span></li>
+      <li class="step-item"><span class="step-number">2</span><span class="step-text">Drain, rinse, and transfer them to a large pot with plenty of fresh water.</span></li>
+      <li class="step-item"><span class="step-number">3</span><span class="step-text">Bring to a rolling boil and boil for 30 minutes.</span></li>
+      <li class="step-item"><span class="step-number">4</span><span class="step-text">Reduce the heat and continue simmering until the beans are tender but still hold their shape.</span></li>
+      <li class="step-item"><span class="step-number">5</span><span class="step-text">Drain and set aside.</span></li>
+    </ol>
+
+    <span class="option-label">Option C: Canned beans</span>
     <div class="intro-block">
-      <strong>Why pinto and Great Northern</strong>
-      For this long-cooked version, I use pinto and Great Northern beans. They hold up better to a long simmer and give the chili a nice mix of creamy and firm texture.
+      Use approximately 4 cups of cooked beans (roughly three 15-oz cans of kidney and pinto beans). Drain and rinse thoroughly before using. Choose no-salt-added beans when possible.
     </div>
 
-    <h2 class="section-title">If You Want Kidney Beans</h2>
-    <div class="intro-block">
-      Use canned kidney beans instead of dried. Drain and rinse them, then add them during the last 30 to 60 minutes of cooking so they don't fall apart.
-    </div>
+    <h3 class="sub-title">2. Prepare the chili</h3>
+    <ol class="steps-list">
+      <li class="step-item"><span class="step-number">1</span><span class="step-text">Heat the butter or ghee in a heavy-bottomed pot over medium heat.</span></li>
+      <li class="step-item"><span class="step-number">2</span><span class="step-text">Add the chopped onion and cook until soft and translucent.</span></li>
+      <li class="step-item"><span class="step-number">3</span><span class="step-text">Add ½ teaspoon of the turmeric and stir for about 30 seconds.</span></li>
+      <li class="step-item"><span class="step-number">4</span><span class="step-text">Increase the heat to medium-high and add the ground beef. Break the meat apart as it cooks, allowing it to brown thoroughly. Avoid stirring constantly. We want the beef to brown and develop flavor rather than boil in its own juices.</span></li>
+      <li class="step-item"><span class="step-number">5</span><span class="step-text">Reduce the heat to medium and add the remaining ½ teaspoon turmeric, cinnamon, coriander, paprika, cardamom, fennel seeds, and black pepper. Stir for about 30 seconds.</span></li>
+      <li class="step-item"><span class="step-number">6</span><span class="step-text">Add the cooked beans, tomato sauce, ½ cup filtered water, and bay leaves. Stir to combine.</span></li>
+      <li class="step-item"><span class="step-number">7</span><span class="step-text">Bring to a gentle boil, then reduce the heat to low and simmer, partially covered, for 45 minutes to 1½ hours, stirring occasionally.</span></li>
+      <li class="step-item"><span class="step-number">8</span><span class="step-text">Check the consistency occasionally and add a little more hot filtered water if the chili becomes too thick.</span></li>
+      <li class="step-item"><span class="step-number">9</span><span class="step-text">Remove the bay leaves. Set aside your baby's portion before adding salt and the optional cayenne to the remaining chili.</span></li>
+      <li class="step-item"><span class="step-number">10</span><span class="step-text">Taste and adjust the seasoning before serving.</span></li>
+    </ol>
 
-    <div class="warning-box">
-      <strong>For little ones:</strong> Keep the cayenne very light or leave it out entirely. You can mash some of the beans into the chili and break the beef into smaller pieces depending on your child's eating skills.
-    </div>
-
-    <h2 class="section-title">Serving Ideas</h2>
+    <h2 class="section-title">Serving Suggestions</h2>
+    <p class="step-intro">Serve the chili on its own or alongside:</p>
     <ul class="tips-list">
-      <li>Avocado</li>
-      <li>Full-fat yogurt or sour cream</li>
-      <li>Shredded cheese</li>
-      <li>Rice</li>
+      <li>Mashed avocado</li>
+      <li>Full-fat plain yogurt or sour cream</li>
       <li>Sourdough bread</li>
-      <li>Extra butter or ghee, if you like</li>
+      <li>Cooked rice</li>
+      <li>Shredded cheese</li>
     </ul>
 
-    <h2 class="section-title">Adaptations by Age</h2>
+    <h2 class="section-title">For Babies & Toddlers</h2>
     <table class="age-table">
       <thead><tr><th>Age</th><th>How to serve</th></tr></thead>
       <tbody>
         <tr>
           <td><strong>9 to 12 months</strong></td>
-          <td>Leave out the cayenne, mash the beans well, and break the beef into very small pieces. Serve a spoonful with yogurt or avocado, and set aside their portion before adding extra salt.</td>
+          <td>
+            <ul>
+              <li>Choose no-salt-added tomato sauce and beans when possible.</li>
+              <li>Leave out the cayenne from your baby's portion.</li>
+              <li>Make sure the beans are completely tender and lightly mash them before serving.</li>
+              <li>Break up any large pieces of ground beef and adjust the consistency according to your child's eating skills.</li>
+            </ul>
+          </td>
         </tr>
         <tr>
           <td><strong>Toddlers</strong></td>
@@ -234,9 +225,15 @@
     </table>
 
     <h2 class="section-title">Storage</h2>
-    <div class="storage-item">
-      <h4>🧊 Fridge</h4>
-      <p>Up to 2 days in an airtight container. <a href="../learn/histamine-cooked-meat.html" style="color: var(--burgundy);">Why we keep cooked meat for 2 days only.</a> Reheat gently, adding a splash of filtered water if the chili has thickened.</p>
+    <div class="storage-grid">
+      <div class="storage-item">
+        <h4>🧊 Fridge</h4>
+        <p>Refrigerate leftovers in an airtight container within two hours of cooking and use within 3 to 4 days.</p>
+      </div>
+      <div class="storage-item">
+        <h4>❄️ Freezer</h4>
+        <p>Freeze individual portions for up to 3 months for easy family meals.</p>
+      </div>
     </div>
 
     <h2 class="section-title">Why This Nourishes</h2>
